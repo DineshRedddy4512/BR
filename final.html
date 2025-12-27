@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BR Services | Premium Local Home Services</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+    body{background:#f8fafc;color:#0f172a}
+
+    :root{
+      --grad:linear-gradient(135deg,#1d4ed8,#06b6d4,#7c3aed);
+      --dark:#020617;
+    }
+
+    header{
+      background:var(--grad);
+      color:#fff;
+      padding:70px 20px;
+      text-align:center;
+      position:relative
+    }
+
+    .lang-toggle{
+      position:absolute;top:20px;right:20px
+    }
+
+    .lang-toggle button{
+      background:rgba(255,255,255,.25);
+      border:none;color:#fff;
+      padding:8px 14px;
+      margin-left:6px;
+      border-radius:20px;
+      font-weight:600;cursor:pointer
+    }
+
+    h1{font-size:42px;font-weight:700}
+    p{font-size:18px;margin-top:8px}
+
+    .btn{
+      display:inline-block;margin:18px 8px 0;
+      padding:14px 28px;border-radius:30px;
+      background:#fff;color:#1d4ed8;
+      font-weight:600;text-decoration:none
+    }
+
+    section{padding:60px 20px;max-width:1100px;margin:auto}
+
+    .section-title{text-align:center;margin-bottom:40px}
+    .section-title h2{font-size:32px;font-weight:700}
+    .section-title p{color:#64748b;font-size:16px}
+
+    .services{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+      gap:26px
+    }
+
+    .card{
+      background:#fff;
+      padding:30px;
+      border-radius:20px;
+      text-align:center;
+      box-shadow:0 15px 40px rgba(0,0,0,.08)
+    }
+
+    .icon{font-size:42px;margin-bottom:14px}
+    .card h3{font-size:20px;margin-bottom:6px}
+    .card p{font-size:14px;color:#64748b}
+
+    .steps{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+      gap:24px
+    }
+
+    .step{
+      background:var(--dark);
+      color:#fff;
+      padding:28px;
+      border-radius:20px;
+      text-align:center
+    }
+
+    .step span{font-size:38px;display:block;margin-bottom:10px}
+
+    .pricing{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+      gap:24px
+    }
+
+    .price-card{
+      background:#fff;
+      padding:28px;
+      border-radius:20px;
+      text-align:center;
+      box-shadow:0 15px 40px rgba(0,0,0,.08);
+      font-size:18px;font-weight:600
+    }
+
+    footer{
+      background:#020617;color:#cbd5f5;
+      padding:35px 20px;text-align:center
+    }
+
+    .lang{display:none}
+    .lang.active{display:block}
+  
+    .mobile-bar{
+      position:fixed;
+      bottom:0;left:0;right:0;
+      display:none;
+      background:linear-gradient(135deg,#1d4ed8,#06b6d4);
+      padding:10px;
+      z-index:9999;
+    }
+    .mobile-bar a{
+      width:50%;
+      text-align:center;
+      color:#fff;
+      font-size:18px;
+      font-weight:600;
+      text-decoration:none;
+      display:inline-block;
+    }
+    @media(max-width:768px){
+      .mobile-bar{display:flex}
+      body{padding-bottom:60px}
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="lang-toggle">
+    <button onclick="setLang('en')">EN</button>
+    <button onclick="setLang('te')">తెలుగు</button>
+  </div>
+
+  <div id="en" class="lang active">
+    <h1>BR Services</h1>
+    <p>Trusted Local Home Services at Your Doorstep</p>
+    <a href="tel:+918919592692" class="btn">📞 Call</a>
+    <a href="https://wa.me/918919592692" class="btn">💬 WhatsApp</a>
+  </div>
+
+  <div id="te" class="lang">
+    <h1>బీఆర్ సర్వీసెస్</h1>
+    <p>మీ ఇంటికే నమ్మకమైన లోకల్ సేవలు</p>
+    <a href="tel:+918919592692" class="btn">📞 కాల్</a>
+    <a href="https://wa.me/918919592692" class="btn">💬 వాట్సాప్</a>
+  </div>
+</header>
+
+<section>
+  <div class="section-title">
+    <h2 id="stitle">Our Services</h2>
+    <p id="ssub">One platform. All essential home services.</p>
+  </div>
+
+  <div class="services">
+    <div class="card"><div class="icon">💡</div><h3 id="s1">Electrician</h3><p id="sd1">Electrical repairs & installations</p></div>
+    <div class="card"><div class="icon">🚰</div><h3 id="s2">Plumber</h3><p id="sd2">Leakages & pipeline works</p></div>
+    <div class="card"><div class="icon">❄️</div><h3 id="s3">AC Service</h3><p id="sd3">Installation & servicing</p></div>
+    <div class="card"><div class="icon">💧</div><h3 id="s4">RO Service</h3><p id="sd4">Repair & filter change</p></div>
+    <div class="card"><div class="icon">🎨</div><h3 id="s5">Painting</h3><p id="sd5">Interior & exterior painting</p></div>
+    <div class="card"><div class="icon">🧹</div><h3 id="s6">House Keeping</h3><p id="sd6">Home & office cleaning services</p></div>
+  </div>
+</section>
+
+<section>
+  <div class="section-title"><h2 id="wtitle">How It Works</h2></div>
+  <div class="steps">
+    <div class="step"><span>📱</span><div id="w1">Message Us</div></div>
+    <div class="step"><span>👨‍🔧</span><div id="w2">Technician Assigned</div></div>
+    <div class="step"><span>✅</span><div id="w3">Job Done</div></div>
+  </div>
+</section>
+
+<section>
+  <div class="section-title"><h2 id="ptitle">Visit Charges</h2></div>
+  <div class="pricing">
+    <div class="price-card">💡 ₹150</div>
+    <div class="price-card">🚰 ₹150</div>
+    <div class="price-card">❄️ ₹250</div>
+    <div class="price-card">💧 ₹200</div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 BR Services | Tenali</p>
+</footer>
+
+<!-- Mobile Sticky Bar -->
+<div class="mobile-bar">
+  <a href="tel:+918919592692">📞 Call</a>
+  <a href="https://wa.me/918919592692">💬 WhatsApp</a>
+</div>
+
+<script>
+function setLang(lang){
+  document.querySelectorAll('.lang').forEach(e=>e.classList.remove('active'));
+  document.getElementById(lang).classList.add('active');
+
+  if(lang==='te'){
+    stitle.innerText='మా సేవలు';
+    ssub.innerText='మీ ఇంటికి అవసరమైన అన్ని సేవలు';
+    s1.innerText='ఎలక్ట్రిషియన్'; sd1.innerText='ఎలక్ట్రికల్ పనులు';
+    s2.innerText='ప్లంబర్'; sd2.innerText='నీటి పైపు పనులు';
+    s3.innerText='ఏసీ సర్వీస్'; sd3.innerText='ఏసీ ఇన్‌స్టాలేషన్ & సర్వీస్';
+    s4.innerText='ఆర్‌ఓ సర్వీస్'; sd4.innerText='ఫిల్టర్ మార్పు & రిపేర్';
+    s5.innerText='పెయింటింగ్'; sd5.innerText='ఇంటి రంగుల పని';
+    s6.innerText='హౌస్ కీపింగ్'; sd6.innerText='ఇంటి శుభ్రపరిచే సేవలు';
+    wtitle.innerText='ఎలా పనిచేస్తుంది';
+    w1.innerText='మెసేజ్ చేయండి';
+    w2.innerText='టెక్నీషియన్ వస్తారు';
+    w3.innerText='పని పూర్తి';
+    ptitle.innerText='విజిట్ ఛార్జీలు';
+  } else {
+    stitle.innerText='Our Services';
+    ssub.innerText='One platform. All essential home services.';
+    s1.innerText='Electrician'; sd1.innerText='Electrical repairs & installations';
+    s2.innerText='Plumber'; sd2.innerText='Leakages & pipeline works';
+    s3.innerText='AC Service'; sd3.innerText='Installation & servicing';
+    s4.innerText='RO Service'; sd4.innerText='Repair & filter change';
+    s5.innerText='Painting'; sd5.innerText='Interior & exterior painting';
+    s6.innerText='House Keeping'; sd6.innerText='Home & office cleaning services';
+    wtitle.innerText='How It Works';
+    w1.innerText='Message Us';
+    w2.innerText='Technician Assigned';
+    w3.innerText='Job Done';
+    ptitle.innerText='Visit Charges';
+  }
+}
+</script>
+
+</body>
+</html>
